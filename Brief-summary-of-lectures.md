@@ -11,6 +11,7 @@
 ![](http://image.prntscr.com/image/db1a21bb00ed4762a90f72f4472b124a.png)
 ![](http://image.prntscr.com/image/605c6edcce204b0b8d4e424f96a3c664.png)
 example
+'''javascript
 module.exports = function(x,y,callback) {
   try {
     if (x < 0 || y < 0) {
@@ -30,4 +31,4 @@ module.exports = function(x,y,callback) {
   catch (error) {
         callback(error,null);
   }
-}
+}'''
