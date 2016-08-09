@@ -5,3 +5,5 @@
 * The _require_ function is used to import a module
 ![](http://image.prntscr.com/image/ab2f97c0eed34cd195615519ee9e927d.png)
 ![](http://image.prntscr.com/image/03e2303ce34b4dc38e9f2b2b78f1988d.png)
+![](http://image.prntscr.com/image/3c523df7cbd145b69f52f16775f59dbe.png)
+![](http://image.prntscr.com/image/8e9df69b424a45018841d36ca553ce90.png)
